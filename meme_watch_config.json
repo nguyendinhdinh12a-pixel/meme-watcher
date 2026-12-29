@@ -1,0 +1,29 @@
+{
+  "price_alert_pct": 10.0,
+  "vol24_alert_usd": 50000,
+  "min_wallet_delta_tokens": 300000,
+  "coins": [
+    {
+      "name": "NYAN",
+      "ca": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump",
+      "supply": 887781973,
+      "vol24_alert_usd": 50000,
+      "wallets": [
+        {"label": "Cụm nến tuần #1", "address": "3syoM3qxcHHFLrf55wVXAHKPiYUaEM5ngLT7oZ1zSzPL"},
+        {"label": "Cụm nến tuần #2", "address": "82AWrmCnqSqqwm2i7wg3mAL7VwuFXvyWSmQ3ng5JHVPe"},
+        {"label": "Holder cũ đáy", "address": "9xL1bdyXptRBkBsaAsjinDSaCCL58eRnghwVQ8SYa3hP"}
+      ]
+    },
+    {
+      "name": "GROYPER",
+      "ca": "AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump",
+      "supply": 1000000000,
+      "vol24_alert_usd": 50000,
+      "wallets": [
+        {"label": "Ví gom 5 tháng (4F4D)", "address": "4F4D14te66pBYfU4WuXRw13zZ6yaLoaHGtgbUYwWdJGG"},
+        {"label": "Ví cá follow (8fSn)", "address": "8fSnLTnRViK83dDesivTsPx2wiRhwti9xoafeMGjEyLJ"},
+        {"label": "Ví mua lớn #1 (FfSM)", "address": "FfSMEuT9sGujzL6AgWYjyKEwPE6apDkAza5c3pJdYhHb"}
+      ]
+    }
+  ]
+}
