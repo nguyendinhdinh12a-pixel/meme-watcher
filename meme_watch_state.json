@@ -1,0 +1,22 @@
+{
+  "coins": {
+    "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump": {
+      "ref_price": 0.0005383,
+      "ref_mc": 477931.0,
+      "vol_alert_ts": 0
+    },
+    "AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump": {
+      "ref_price": 0.0001282,
+      "ref_mc": 128200.0,
+      "vol_alert_ts": 0
+    }
+  },
+  "wallets": {
+    "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump:3syoM3qxcHHFLrf55wVXAHKPiYUaEM5ngLT7oZ1zSzPL": 3930271.957599,
+    "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump:82AWrmCnqSqqwm2i7wg3mAL7VwuFXvyWSmQ3ng5JHVPe": 4880417.111447,
+    "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump:9xL1bdyXptRBkBsaAsjinDSaCCL58eRnghwVQ8SYa3hP": 5847743.555602,
+    "AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump:4F4D14te66pBYfU4WuXRw13zZ6yaLoaHGtgbUYwWdJGG": 39836113.102217,
+    "AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump:8fSnLTnRViK83dDesivTsPx2wiRhwti9xoafeMGjEyLJ": 23000000.0,
+    "AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump:FfSMEuT9sGujzL6AgWYjyKEwPE6apDkAza5c3pJdYhHb": 24799987.363311
+  }
+}
